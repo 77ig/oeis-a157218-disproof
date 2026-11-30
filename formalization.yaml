@@ -1,4 +1,6 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: "v0.4"
+
 project:
   name: "Disproof of Zhi-Wei Sun's Conjecture on OEIS A157218"
   description: >-
@@ -6,22 +8,32 @@ project:
   authors:
     - name: "77ig"
       github: "77ig"
+  license: "MIT"
   responsible_maintainers:
     - name: "77ig"
       github: "77ig"
-  license: "MIT"
+
 classification:
   arxiv:
     - "math.NT"
   msc2020:
     - "11P32"
     - "11A41"
+
 sources:
-  - title: "OEIS A157218: Number of ways to write 2n+1 as p + 2^x + 7*2^y"
-    authors:
-      - name: "Zhi-Wei Sun"
+  - title: "Counterexample N = 445466268731 to Zhi-Wei Sun's OEIS A157218 conjecture (Nov 25, 2026)"
     id: "https://oeis.org/A157218"
     type: "web post"
-alignment:
-  - informal: "Counterexample N = 445466268731 refuting Zhi-Wei Sun's OEIS A157218 conjecture"
-    formal: "OEISA157218.disproof"
+    relationship: "formalizes"
+
+status:
+  scope: >-
+    Complete formal certification that N = 445466268731 admits no representation p + 2^x + 7*2^y with prime p = 1 (mod 6) using only Init.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+  review:
+    status: "self-assessed"
+    reviewers:
+      - "77ig"
+    notes: "Compiled cleanly under Lean 4.35.0 (Init only) and verified with leanchecker."
