@@ -1,0 +1,27 @@
+version: "v0.4"
+project:
+  name: "Disproof of Zhi-Wei Sun's Conjecture on OEIS A157218"
+  description: >-
+    Self-contained pure-Init Lean 4.35.0 kernel proof refuting Zhi-Wei Sun's conjecture on OEIS A157218 that every odd integer N > 34 can be written as p + 2^x + 7 * 2^y with prime p = 1 (mod 6) and x, y >= 1, certifying the odd counterexample N = 445466268731.
+  authors:
+    - name: "77ig"
+      github: "77ig"
+  responsible_maintainers:
+    - name: "77ig"
+      github: "77ig"
+  license: "MIT"
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11P32"
+    - "11A41"
+sources:
+  - title: "OEIS A157218: Number of ways to write 2n+1 as p + 2^x + 7*2^y"
+    authors:
+      - name: "Zhi-Wei Sun"
+    id: "https://oeis.org/A157218"
+    type: "web post"
+alignment:
+  - informal: "Counterexample N = 445466268731 refuting Zhi-Wei Sun's OEIS A157218 conjecture"
+    formal: "OEISA157218.disproof"
